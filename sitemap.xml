@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://pxe-boot.com/</loc>
+  </url>
+  <url>
+    <loc>https://pxe-boot.com/examples.html</loc>
+  </url>
+  <url>
+    <loc>https://pxe-boot.com/models/isa.html</loc>
+  </url>
+  <url>
+    <loc>https://pxe-boot.com/models/bea.html</loc>
+  </url>
+  <url>
+    <loc>https://pxe-boot.com/models/hex.html</loc>
+  </url>
+  <url>
+    <loc>https://pxe-boot.com/models/mochi.html</loc>
+  </url>
+  <url>
+    <loc>https://pxe-boot.com/models/rook.html</loc>
+  </url>
+  <url>
+    <loc>https://pxe-boot.com/models/tala.html</loc>
+  </url>
+</urlset>

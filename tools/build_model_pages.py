@@ -194,8 +194,16 @@ def chrome(title, description, canonical, depth, current, body):
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{html.escape(title)}</title>
   <meta name="description" content="{html.escape(description)}">
-  <meta name="robots" content="noindex, nofollow">
   <link rel="canonical" href="{html.escape(canonical)}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PXE Boot">
+  <meta property="og:title" content="{html.escape(title)}">
+  <meta property="og:description" content="{html.escape(description)}">
+  <meta property="og:url" content="{html.escape(canonical)}">
+  <meta property="og:image" content="https://pxe-boot.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="PXE Boot. Build your digital self. Own it.">
   <meta name="theme-color" content="#0f172a">
   <link rel="icon" href="{prefix}favicon.svg" type="image/svg+xml">
   <link rel="icon" href="{prefix}favicon.ico" sizes="any">
