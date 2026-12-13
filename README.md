@@ -24,7 +24,7 @@ Icons at the site root: `favicon.ico`, `favicon.svg` (follows light and dark bro
 
 Colors in `styles.css`: primary teal `#0f766e`, glow teal `#5eead4`, ink `#0f172a`, light `#f8fafc`, slate `#475569`, accent `#0d9488` for buttons and links.
 
-The page still sends `noindex, nofollow`. Remove that meta tag before a public launch.
+All public pages are indexable. `robots.txt` allows all crawlers and points to `sitemap.xml`, which lists every public page. `tools/build_model_pages.py` generates the example and character pages, so keep its head template free of any robots exclusion.
 
 ## Ordering
 
