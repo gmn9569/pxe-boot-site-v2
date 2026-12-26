@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Text message alerts | PXE Boot</title>
+  <meta name="description" content="Sign up for SMS text message alerts from PXE Boot: card balance updates, reward notices and occasional offers. Reply STOP to opt out.">
+  <link rel="canonical" href="https://pxe-boot.com/sms.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .sms{padding:56px 0 72px;max-width:760px}
+    .sms h1{font-size:clamp(2rem,5vw,2.8rem);line-height:1.12;margin:0 0 12px}
+    .sms h2{font-size:1.2rem;margin:34px 0 8px}
+    .sms p,.sms li{color:var(--muted)}
+    .sms .updated{font-size:.9rem;margin-top:28px}
+    .sms-form{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;margin:18px 0 8px}
+    .sms-form label.field{display:block;font-weight:700;color:var(--ink);margin:0 0 6px}
+    .sms-form input[type="tel"]{width:100%;font:inherit;padding:14px 18px;border:1px solid #cbd5e1;border-radius:12px;background:#fff}
+    .consent{display:flex;gap:10px;align-items:flex-start;margin:16px 0 18px;font-size:.95rem;color:var(--muted);line-height:1.5}
+    .consent input{flex:none;width:18px;height:18px;margin:4px 0 0}
+  </style>
+</head>
+<body>
+  <header class="top"><div class="wrap nav"><a class="brand" href="index.html"><span style="color:#fff;font-weight:800;font-size:1.35rem;letter-spacing:.02em">PXE Boot</span></a><ul><li><a href="index.html">Home</a></li><li><a href="terms.html">Terms</a></li><li><a href="privacy.html">Privacy</a></li></ul></div></header>
+  <main class="wrap sms">
+    <p class="eyebrow on-light">Text messages</p>
+    <h1>PXE Boot text message alerts</h1>
+    <p>PXE Boot teaches you to create digital versions of yourself: avatars, voice clones, and likeness assets. Customers who sign up here can get occasional SMS text messages from PXE BOOT about card balance updates and reward notices.</p>
+
+    <h2>Sign up for texts</h2>
+    <form class="sms-form" action="https://formspree.io/f/mjywzjlw" method="POST">
+      <label class="field" for="sms-phone">Mobile phone number</label>
+      <input id="sms-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(337) 555-0123" required>
+      <label class="consent" for="sms-consent">
+        <input id="sms-consent" name="sms_consent" type="checkbox" value="yes" required>
+        <span>By checking this box and submitting your mobile number, you agree to receive recurring automated text messages from PXE BOOT about card balance updates and reward notices at the number provided. Message frequency varies (typically no more than 10 messages per month). Message and data rates may apply. Reply STOP to opt out or HELP for help. Consent is not a condition of purchase. See our <a href="terms.html">Terms and Conditions</a> and <a href="privacy.html">Privacy Policy</a>.</span>
+      </label>
+      <input type="hidden" name="_subject" value="PXE Boot SMS sign-up">
+      <input type="hidden" name="source" value="pxe-boot.com/sms.html">
+      <button class="btn" type="submit">Sign up for texts</button>
+    </form>
+
+    <h2>Other ways to sign up</h2>
+    <p>You can also opt in by texting <strong>START</strong> to <a href="sms:+13373769994">+1 (337) 376-9994</a> from your mobile phone. You will receive a confirmation text message.</p>
+
+    <h2>What you will receive</h2>
+    <p>Examples of our PXE BOOT text messages:</p>
+    <ul>
+      <li>PXE BOOT: A card balance update is available for your card ending in [last 4 digits]. View details at https://pxe-boot.com. Reply STOP to opt out, HELP for help.</li>
+      <li>PXE BOOT: Good news - your reward notice is ready to view at https://pxe-boot.com. Reply STOP to opt out, HELP for help.</li>
+    </ul>
+
+    <h2>How to opt out or get help</h2>
+    <ul>
+      <li><strong>To stop texts:</strong> reply <strong>STOP</strong> to any message from PXE BOOT. You will get one final confirmation and no more texts.</li>
+      <li><strong>For help:</strong> reply <strong>HELP</strong> to any message, or email <a href="mailto:info@pxe-boot.com">info@pxe-boot.com</a>.</li>
+    </ul>
+    <p>We do not share your mobile number with third parties or affiliates for marketing or promotional purposes. See our <a href="terms.html">Terms and Conditions</a> and <a href="privacy.html">Privacy Policy</a>.</p>
+    <p class="updated">Last updated: December 25, 2026</p>
+  </main>
+  <footer class="foot"><div class="wrap"><p>&copy; <span id="year">2026</span> PXE Boot. You learn it, you own it.</p><p class="small"><a href="https://pxe-boot.com/">pxe-boot.com</a> · <a href="index.html">Home</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p></div></footer>
+</body>
+</html>
